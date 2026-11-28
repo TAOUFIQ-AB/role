@@ -1,2 +1,2 @@
 # CI-only tooling.
-PyYAML==6.0.3
+PyYAML==6.0.4
